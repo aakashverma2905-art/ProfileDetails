@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Arjun Verma | QA Automation Engineer</title>
+
+<style>
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f5f6fa;
+  color: #2f3640;
+}
+
+header {
+  background: #273c75;
+  color: white;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+section {
+  padding: 40px;
+  max-width: 900px;
+  margin: auto;
+}
+
+h2 {
+  border-bottom: 2px solid #dcdde1;
+  padding-bottom: 10px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  margin: 15px 0;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+ul {
+  padding-left: 20px;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #273c75;
+  color: white;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+  <h1>Arjun Verma</h1>
+  <p>Senior QA Analyst | Automation Testing | Tosca Expert</p>
+</header>
+
+<section>
+  <h2>About Me</h2>
+  <div class="card">
+    <p>
+    Senior Quality Analyst with 8+ years of experience in Automation and Manual Testing. 
+    Expertise in Tosca automation, API testing, and test data management. Proven track record 
+    of leading QA teams, automating 2500+ test cases, and delivering high-quality applications 
+    across Healthcare, Audit, and Life Sciences domains.
+    </p>
+  </div>
+</section>
+
+<section>
+  <h2>Skills</h2>
+  <div class="card">
+    <ul>
+      <li>Tosca Automation Tool, CITS</li>
+      <li>API Testing, Regression Testing, Smoke Testing</li>
+      <li>Azure DevOps, Postman, HP ALM, Git</li>
+      <li>SQL, ServiceNow, BMC Remedy</li>
+      <li>Test Data Management, Distributed Execution (DEX)</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Experience</h2>
+  <div class="card">
+    <h3>Senior QA – NewVision Software</h3>
+    <p>2022 – Present</p>
+    <ul>
+      <li>Led team of 6 QA engineers</li>
+      <li>Automated 600+ regression test cases</li>
+      <li>Built API automation POC with JSON validation</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>TCS – Automation Test Engineer</h3>
+    <p>2016 – 2022</p>
+    <ul>
+      <li>Automated 2500+ test cases</li>
+      <li>Worked on Deloitte, Bayer, GSK projects</li>
+      <li>Handled distributed execution and test data</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Projects</h2>
+
+  <div class="card">
+    <h3>Omnia – Deloitte</h3>
+    <p>
+    Led QA team and implemented in-sprint automation. Automated regression suite and 
+    built API validation framework with JSON comparison.
+    </p>
+  </div>
+
+  <div class="card">
+    <h3>Cortex – Deloitte</h3>
+    <p>
+    End-to-end testing with 2500+ automated test cases using Tosca across multiple environments.
+    </p>
+  </div>
+
+  <div class="card">
+    <h3>Healthcare Automation Project</h3>
+    <p>
+    Automated 600+ test cases using CITS tool, improving testing efficiency and accuracy.
+    </p>
+  </div>
+
+</section>
+
+<section>
+  <h2>Contact</h2>
+  <div class="card">
+    <p>Email: arjunverma0209@gmail.com</p>
+    <p>Phone: +91-7000825734</p>
+    <p>Location: Madhya Pradesh, India</p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Arjun Verma | Portfolio</p>
+</footer>
+
+</body>
+</html>
